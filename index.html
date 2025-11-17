@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+    <h1>Royal Dashboard</h1>
+    <input type="text" class="search" placeholder="Cari Kelas, Dokumen, Aktifitas dll...">
+</header>
+
+<div class="container">
+    <nav class="sidebar">
+        <ul>
+            <li data-target="home">Home</li>
+            <li data-target="mahasiswa">Mahasiswa</li>
+            <li data-target="progres">Kelas</li>
+            <li data-target="aktivitas">Aktifitas</li>
+            <li data-target="statistik">Statistik</li>
+            <li data-target="lampiran">Dokumen</li>
+            <li>Settings</li>
+            <li class="signout">Sign Out</li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+<div id="home" style="display:none;"></div>
+<div id="mahasiswa" style="display:none;"></div>
+
+        <!-- Header -->
+        <div class="header-box">
+            <div class="welcome-text">
+                <h3 id="welcome-title">Selamat Datang, Tiara Emilia Putri<br>Kelas SI-3F</h3>
+                <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+            </div>
+            <div class="profile">
+                <img src="Asset-Image/pototiara.png" alt="">
+            </div>
+        </div>
+
+    <br><br><br>
+
+        <div class="content">
+
+    <div class="box statistik" id="statistik">
+        <h4>Statistik Mahasiswa</h4>
+        <img src="Asset-Image/Chart.jpg" alt="chart">
+    </div>
+
+    <div class="box progres" id="progres">
+        <h4>Progres Kelas</h4>
+
+        <div class="progres-item">
+            <p class="judul">Matakuliah A</p>
+            <p class="jumlah">78 Pendaftar</p>
+        </div>
+
+        <div class="progres-item">
+            <p class="judul">Matakuliah B</p>
+            <p class="jumlah">30 Pendaftar</p>
+        </div>
+
+        <div class="progres-item">
+            <p class="judul">Matakuliah C</p>
+            <p class="jumlah">40 Pendaftar</p>
+        </div>
+
+        <div class="progres-item">
+            <p class="judul">Matakuliah D</p>
+            <p class="jumlah">10 Pendaftar</p>
+        </div>
+    </div>
+
+    <div class="box aktivitas" id="aktivitas">
+        <h4>Aktifitas Selanjutnya</h4>
+
+        <div class="act-item">
+            <p class="judul">Perkuliahan Daring 1</p>
+            <p class="jumlah">Senin, 15 Januari 2025</p>
+        </div>
+
+        <div class="act-item">
+            <p class="judul">Perkuliahan Daring 1</p>
+            <p class="jumlah">Selasa, 15 Februari 2025</p>
+        </div>
+
+        <div class="act-item">
+            <p class="judul">Perkuliahan Daring 1</p>
+            <p class="jumlah">Rabu, 15 Maret 2025</p>
+        </div>
+
+        <div class="act-item">
+            <p class="judul">Perkuliahan Daring 1</p>
+            <p class="jumlah">Kamis, 15 April 2025</p>
+        </div>
+    </div>
+
+</div> <!-- penutup .content -->
+
+<!-- Lampiran turun ke bawah -->
+<div class="lampiran" id="lampiran">
+    <h4>Lampiran</h4>
+
+    <div class="lamp-item">
+        <strong>Lampiran Dokumen 1</strong> - Matakuliah A |
+        <a href="#">Lihat Dokumen</a>
+    </div>
+
+    <div class="lamp-item">
+        <strong>Lampiran Dokumen 2</strong> - Matakuliah B |
+        <a href="#">Lihat Dokumen</a>
+    </div>
+
+    <div class="lamp-item">
+        <strong>Lampiran Dokumen 3</strong> - Matakuliah C |
+        <a href="#">Lihat Dokumen</a>
+    </div>
+</div>
+
+    </main>
+
+</div>
+<script src="java.js"></script>
+</body>
+</html>
